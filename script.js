@@ -93,6 +93,7 @@ const getClass = () => {
     li.appendChild(span);
     
     assignedList.appendChild(li);
+    assignedList.scrollTop = assignedList.scrollHeight;
 
     studentName.value = "";
 };

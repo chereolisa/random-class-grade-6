@@ -24,6 +24,7 @@
 .container3{
     flex: 2;
     padding: 5rem 2rem;
+    height: auto; 
 }
 
 button{
@@ -103,4 +104,15 @@ h4{
 .grade6 {
   color: #ff5722;   /* orange */
   font-weight: bold;
+}
+
+ul {
+  max-height: 15rem; /* or any height you want */
+  overflow-y: auto;  /* adds vertical scrollbar when content exceeds */
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  /* background-color: #f9f9f9; */
+  list-style: none; /* optional, removes bullets */
+  margin: 0;
 }
